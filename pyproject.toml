@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qnx-ready"
+version = "1.0.0"
+description = "Host tool that scores C/C++ projects for QNX 8.0 portability and generates qcc/CMake build files"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Shaohua Chen" }]
+keywords = ["qnx", "qnx-8", "neutrino", "real-time", "porting", "devtool"]
+
+[project.scripts]
+qnx-ready = "qnx_ready.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["qnx_ready*"]
